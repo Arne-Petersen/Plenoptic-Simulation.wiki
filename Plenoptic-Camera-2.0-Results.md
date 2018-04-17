@@ -1,0 +1,1 @@
+Some results of a plenoptic camera 2.0 configuration, i.e. the distance between sensor and MLA is set to 1.7mm, which is 0.3mm shorter than the microlens focal distance.
