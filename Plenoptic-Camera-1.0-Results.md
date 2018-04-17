@@ -1,0 +1,1 @@
+Some results of a plenoptic camera 1.0 configuration, i.e. the distance between sensor and MLA is set to the microlens focal distance, 2mm.
