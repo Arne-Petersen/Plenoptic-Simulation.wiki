@@ -1,0 +1,1 @@
+Here we show some sub-aperture images calculated from plenoptic camera 1.0 renderings.
