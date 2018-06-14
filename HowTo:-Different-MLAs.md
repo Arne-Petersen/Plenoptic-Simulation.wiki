@@ -24,4 +24,12 @@ The green frames contain the input parameters:
 - MLA height and width in mm  
 - Aperture radius relative to the microlens size (current default is 80%)  
 
-In order to prevent scaling issues you should currently use the same MLA height and width. Furthermore, if the number of lenses is changed to a very low or high number, you should consider, adjusting the main lens apertures as well as the microlens focus setting. The procedures are explained [here](https://github.com/Arne-Petersen/Plenoptic-Simulation/wiki/HowTo:-Main-lens-apertures-and-MLA-focal-length).
+In order to prevent scaling issues you should currently use the same MLA height and width. Furthermore, if the number of lenses is changed to a very low or high number, you should consider, adjusting the main lens apertures as well as the microlens focus setting. The former is easily done as explained [here](https://github.com/Arne-Petersen/Plenoptic-Simulation/wiki/HowTo:-Main-lens-apertures-and-MLA-focal-length). The latter, however, is currently "hidden" in the node configuration. As explained in our paper, we (ab)use the lensmaker's equation to approximate a real MLAs refraction behaviour. Here, we specifically set the materials IOR to 1000 and the radius of a microlens to 1998mm, which results in a focal length of 2mm. In order to change the focal length of the microlenses, the MLA materials have to be modified regarding the IOR and radius. You have to change:
+
+1. The IOR in the back plane material as shown in the following image
+
+[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f1.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f1.png)
+
+2. The IOR and radius in the front plane material as shown here
+
+[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f2.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f2.png)
