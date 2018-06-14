@@ -12,7 +12,7 @@ In order to modify the MLA regarding size, number of lenses or apertures, the ma
 
 To change the mentioned values, first click on a material. The node editor should then show the material nodes which we sorted into groups for an easier understanding.  
 
-<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_nodes1.png" alt="_missing_image_" width="600">
+[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_nodes1.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_nodes1.png)
 
 The green frames contain the input parameters:
 - Number of lenses  
