@@ -9,3 +9,8 @@ In the sections
 [Plenoptic Camera 2.0 Results](https://github.com/Arne-Petersen/Plenoptic-Simulation/wiki/Plenoptic-Camera-2.0-Results)  
 [Sub-aperture Images](https://github.com/Arne-Petersen/Plenoptic-Simulation/wiki/Sub-aperture-Images)  
 we show some results from the corresponding plenoptic camera setups as well as sub-aperture images calculated via a standard algorithm.
+
+Furthermore, we offer some explanations on how to use our simulation and the modification of certain values here:  
+[MLAs and their configuration](https://github.com/Arne-Petersen/Plenoptic-Simulation/wiki/HowTo:-Different-MLAs)  
+[Main lens apertures](https://github.com/Arne-Petersen/Plenoptic-Simulation/wiki/HowTo:-Main-lens-apertures)  
+
