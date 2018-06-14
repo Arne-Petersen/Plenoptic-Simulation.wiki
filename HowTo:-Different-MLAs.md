@@ -28,8 +28,8 @@ In order to prevent scaling issues you should currently use the same MLA height 
 
 1. The IOR in the back plane material as shown in the following image
 
-[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f1.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f1.png)
+[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f2.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f2.png)
 
 2. The IOR and radius in the front plane material as shown here
 
-[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f2.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f2.png)
+[<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f1.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_f1.png)
