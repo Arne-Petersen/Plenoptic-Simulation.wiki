@@ -15,7 +15,7 @@ To change the mentioned values, first click on a material. The node editor shoul
 [<img src="https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_nodes1.png" alt="_missing_image_" width="600">](https://raw.githubusercontent.com/Arne-Petersen/Plenoptic-Simulation/master/images/HowTo/howto_mla_nodes1.png)
 
 The green frames contain the input parameters:
-- Number of lenses  
+- Number of lenses (should be equal in both materials of an MLA!)
 - MLA height and width in mm
 - Aperture radius relative to the microlens size (current default is 80%)
 
